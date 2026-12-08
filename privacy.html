@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — AIbokey</title>
+    <meta
+      name="description"
+      content="Privacy policy for AIbokey: what leaves your device, screen translation, accounts, and sensitive fields."
+    />
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/img/app-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Noto+Sans+Sinhala:wght@400;600;700&family=Outfit:wght@650;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-title-key="documentTitlePrivacy">
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/img/app-icon.png" width="36" height="36" alt="" />
+          <span class="brand-text"><span class="brand-aibo">Aibo</span><span class="brand-key">Key</span></span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html#context" data-i18n="nav.context">Context</a>
+          <a href="index.html#features" data-i18n="nav.features">Features</a>
+          <a href="index.html#download" data-i18n="nav.download">Download</a>
+          <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        </nav>
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="si" aria-pressed="false">SI</button>
+          </div>
+          <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">
+            <span aria-hidden="true"></span>
+            <span class="visually-hidden" data-i18n="nav.menu">Menu</span>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" data-mobile-nav hidden>
+        <a href="index.html#context" data-i18n="nav.context">Context</a>
+        <a href="index.html#features" data-i18n="nav.features">Features</a>
+        <a href="index.html#download" data-i18n="nav.download">Download</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="container page-hero">
+        <h1 data-i18n="privacyPage.title">Privacy Policy</h1>
+        <p data-i18n="privacyPage.lead">
+          AIbokey treats everything you type and everything on your screen as potentially sensitive.
+        </p>
+        <p style="margin-top: 0.75rem" data-i18n="privacyPage.updated">
+          Based on the project privacy documentation.
+        </p>
+      </div>
+
+      <article class="container prose">
+        <h2 data-i18n="privacyPage.leaves.title">What leaves the device</h2>
+        <p data-i18n="privacyPage.leaves.p1">
+          Nothing is sent while you type. Text is sent only when you tap Translate, Detect or Retry, or after you
+          approve a screen capture.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="privacyPage.table.workflow">Workflow</th>
+              <th data-i18n="privacyPage.table.sent">What is sent</th>
+              <th data-i18n="privacyPage.table.where">Where</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-i18n="privacyPage.table.keyboard">Keyboard Translate</td>
+              <td data-i18n="privacyPage.table.keyboardSent">
+                Text in the current field (up to 2000 characters), language codes, mode
+              </td>
+              <td data-i18n="privacyPage.table.backend">
+                Your AIbokey backend, then the configured translation provider
+              </td>
+            </tr>
+            <tr>
+              <td data-i18n="privacyPage.table.incoming">Incoming translator</td>
+              <td data-i18n="privacyPage.table.incomingSent">The text you submitted</td>
+              <td data-i18n="privacyPage.table.backend">
+                Your AIbokey backend, then the configured translation provider
+              </td>
+            </tr>
+            <tr>
+              <td data-i18n="privacyPage.table.screen">Screen translation</td>
+              <td data-i18n="privacyPage.table.screenSent">
+                Only recognised text (up to 50 segments, 8000 characters). The screenshot never leaves the device
+              </td>
+              <td data-i18n="privacyPage.table.backend">
+                Your AIbokey backend, then the configured translation provider
+              </td>
+            </tr>
+            <tr>
+              <td data-i18n="privacyPage.table.languages">Language list</td>
+              <td data-i18n="privacyPage.table.languagesSent">Nothing personal</td>
+              <td data-i18n="privacyPage.table.backend">
+                Your AIbokey backend, then the configured translation provider
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2 data-i18n="privacyPage.screen.title">Screen translation</h2>
+        <ul>
+          <li data-i18n="privacyPage.screen.l1">
+            Capture starts only after you approve Android’s Share your screen dialog. Android asks again for every
+            capture.
+          </li>
+          <li data-i18n="privacyPage.screen.l2">
+            AIbokey takes one frame and stops. There is no continuous recording and no accessibility service.
+          </li>
+          <li data-i18n="privacyPage.screen.l3">
+            The frame stays in memory only, never written to disk, and is dropped when you leave the results screen.
+          </li>
+          <li data-i18n="privacyPage.screen.l4">
+            Text recognition runs on the device with Google ML Kit. Images and recognised text are not listed in ML
+            Kit’s diagnostics disclosure; device and usage analytics may still be sent by that SDK.
+          </li>
+        </ul>
+
+        <h2 data-i18n="privacyPage.copy.title">Copied messages</h2>
+        <p data-i18n="privacyPage.copy.p1">
+          With Translate copied messages on (default), the keyboard may translate a recent copy into your language.
+          Passwords, codes, links, sensitive clipboard items, older copies and text already in your language are
+          skipped. The clipboard is not stored.
+        </p>
+
+        <h2 data-i18n="privacyPage.backend.title">Account and backend</h2>
+        <ul>
+          <li data-i18n="privacyPage.backend.l1">Provider API keys live only on the server, never in the APK.</li>
+          <li data-i18n="privacyPage.backend.l2">
+            Google Sign-In stores account id, email, subscription status and quota counts. Translation message text is
+            not stored.
+          </li>
+          <li data-i18n="privacyPage.backend.l3">
+            Delete your account in Settings. That removes the account row and related sessions and subscription records.
+          </li>
+          <li data-i18n="privacyPage.backend.l4">
+            The backend does not log request or response text. Logs keep request id, route, status, latency, text length
+            and provider name only.
+          </li>
+        </ul>
+
+        <h2 data-i18n="privacyPage.device.title">On the device</h2>
+        <ul>
+          <li data-i18n="privacyPage.device.l1">
+            Preferences stay in app-private storage. Translation history is not kept in this version.
+          </li>
+          <li data-i18n="privacyPage.device.l2">
+            Word suggestions and spell check run offline from bundled word lists.
+          </li>
+          <li data-i18n="privacyPage.device.l3">
+            Learned words can be saved on the phone only. App backup is disabled for those files. Clear learned words
+            anytime in Settings.
+          </li>
+        </ul>
+
+        <h2 data-i18n="privacyPage.sensitive.title">Sensitive fields</h2>
+        <p data-i18n="privacyPage.sensitive.p1">
+          Translation is disabled in password and PIN fields and in apps that mark the field as incognito.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-links">
+          <a href="index.html" data-i18n="nav.download">Download</a>
+          <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+          <a href="https://github.com/AiboKeyBoard/AiboKeyboard" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <p data-i18n="footer.copy">© AIbokey. Android keyboard for Sinhala, Singlish and translate-before-send.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

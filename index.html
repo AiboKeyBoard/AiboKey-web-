@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AIbokey — The keyboard that gets what you mean</title>
+    <meta
+      name="description"
+      content="AIbokey understands Sinhala slang, short forms, feelings and names. Translate before you send, pick your tone, and fix English grammar on Android."
+    />
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/img/app-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,650&family=Manrope:wght@400;600;700;800&family=Noto+Sans+Sinhala:wght@400;600;700&family=Outfit:wght@650;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <img src="assets/img/app-icon.png" width="36" height="36" alt="" />
+          <span class="brand-text"><span class="brand-aibo">Aibo</span><span class="brand-key">Key</span></span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#context" data-i18n="nav.context">Context</a>
+          <a href="#features" data-i18n="nav.features">Features</a>
+          <a href="#download" data-i18n="nav.download">Download</a>
+          <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        </nav>
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="si" aria-pressed="false">SI</button>
+          </div>
+          <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">
+            <span aria-hidden="true"></span>
+            <span class="visually-hidden" data-i18n="nav.menu">Menu</span>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" data-mobile-nav hidden>
+        <a href="#context" data-i18n="nav.context">Context</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#download" data-i18n="nav.download">Download</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="hero-brand">
+              <img src="assets/img/app-icon.png" width="72" height="72" alt="" />
+              <div class="hero-brand-name"><span class="brand-aibo">Aibo</span><span class="brand-key">Key</span></div>
+            </div>
+            <h1>
+              <span data-i18n="hero.titleBefore">The keyboard that gets</span>
+              <em data-i18n="hero.titleEm">what you mean.</em>
+            </h1>
+            <p class="hero-lead" data-i18n="hero.lead">
+              Sinhala slang, short forms, feelings and names — translated with context before you send. Natural or
+              Direct. Grammar fixed too.
+            </p>
+            <div class="hero-cta" id="download">
+              <a
+                class="btn btn-primary is-disabled"
+                id="download-btn"
+                href="#"
+                aria-disabled="true"
+                data-i18n="hero.download"
+                >Download APK</a
+              >
+              <a class="btn btn-ghost" href="#problem" data-i18n="hero.seeWhy">See why it matters</a>
+            </div>
+            <div class="hero-meta">
+              <span id="download-version" data-i18n="hero.comingSoon">Coming soon</span>
+              <span id="download-size" hidden></span>
+              <span class="meta-android">
+                <svg class="android-mark" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"
+                  />
+                </svg>
+                <span data-i18n="hero.android">Android 8.0+</span>
+              </span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="phone">
+              <img
+                src="assets/img/hero-keyboard-dark.png"
+                width="900"
+                height="980"
+                alt="AiboKey keyboard with SI/EN, Natural mode and AI translate"
+                loading="eager"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="problem">
+        <div class="container story-split">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="problem.eyebrow">Lost in translation</p>
+            <h2>
+              <span data-i18n="problem.titleBefore">Other tools</span>
+              <em data-i18n="problem.titleEm">miss the chat.</em>
+            </h2>
+            <p data-i18n="problem.lead">
+              Slang becomes milk. Short forms are ignored. Names turn into random words.
+            </p>
+            <ul class="pill-list reveal">
+              <li data-i18n="problem.pill1">ela kiri! → Ela milk!</li>
+              <li data-i18n="problem.pill2">mchn gdnt → mchn gdnt</li>
+              <li data-i18n="problem.pill3">machan → machine</li>
+              <li data-i18n="problem.pill4">සඳුන් → sandalwood</li>
+            </ul>
+          </div>
+          <figure class="promo-shot reveal">
+            <img src="assets/img/promo-problem.jpg" width="540" height="960" alt="" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="context">
+        <div class="container story-split story-split-reverse">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="context.eyebrow">Enter AIbokey</p>
+            <h2>
+              <span data-i18n="context.titleBefore">Understands</span>
+              <em data-i18n="context.titleEm">context.</em>
+            </h2>
+            <p data-i18n="context.lead">
+              AI that gets slang, short forms, feelings and names — then lets you insert only when it looks right.
+            </p>
+            <div class="example-grid">
+              <article class="example-card reveal">
+                <span class="tag" data-i18n="context.slang">Slang</span>
+                <p class="from">ela kiri!</p>
+                <p class="to" data-i18n="context.slangTo">That’s awesome! 🔥</p>
+              </article>
+              <article class="example-card reveal">
+                <span class="tag" data-i18n="context.short">Short forms</span>
+                <p class="from">mchn gdnt</p>
+                <p class="to" data-i18n="context.shortTo">Good night, bro 🌙</p>
+              </article>
+              <article class="example-card reveal">
+                <span class="tag" data-i18n="context.feelings">Feelings</span>
+                <p class="from">ane sorry machan, heta ba 😩</p>
+                <p class="to" data-i18n="context.feelingsTo">So sorry bro, can’t make it tomorrow 😩</p>
+              </article>
+              <article class="example-card reveal">
+                <span class="tag" data-i18n="context.names">Names</span>
+                <p class="from">මම සඳුන් එක්ක නුවරඑළියට යනවා</p>
+                <p class="to" data-i18n="context.namesTo">I’m going to Nuwara Eliya with Sandun.</p>
+              </article>
+            </div>
+          </div>
+          <figure class="promo-shot reveal">
+            <img src="assets/img/promo-solution.jpg" width="540" height="960" alt="" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="tone">
+        <div class="container story-split">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="tone.eyebrow">Before you send</p>
+            <h2>
+              <span data-i18n="tone.titleBefore">Pick your</span>
+              <em data-i18n="tone.titleEm">tone.</em>
+            </h2>
+            <p data-i18n="tone.lead">
+              Natural or Direct. For some languages, choose how polite it sounds. Review, edit, then Insert.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="tone.item1">SI / EN swap on the toolbar</li>
+              <li data-i18n="tone.item2">Natural and Direct styles</li>
+              <li data-i18n="tone.item3">Dismiss, Edit or Insert — you stay in control</li>
+            </ul>
+          </div>
+          <figure class="promo-shot reveal">
+            <img src="assets/img/promo-tone.jpg" width="540" height="960" alt="" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="grammar">
+        <div class="container story-split story-split-reverse">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="grammar.eyebrow">English to English</p>
+            <h2>
+              <span data-i18n="grammar.titleBefore">Grammar?</span>
+              <em data-i18n="grammar.titleEm">Fixed.</em>
+            </h2>
+            <p data-i18n="grammar.lead">
+              Translate English to English and AIbokey cleans up the sentence before you insert it.
+            </p>
+            <div class="grammar-demo reveal">
+              <p class="from">me and him goes office yesterday</p>
+              <p class="to" data-i18n="grammar.exampleTo">He and I went to the office yesterday.</p>
+            </div>
+          </div>
+          <figure class="promo-shot reveal">
+            <img src="assets/img/promo-grammar.jpg" width="540" height="960" alt="" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 data-i18n="features.title">Everything on the keyboard</h2>
+            <p data-i18n="features.lead">
+              Type in Sinhala or Singlish, translate when you ask, and keep suggestions offline on the phone.
+            </p>
+          </div>
+          <div class="feature-list">
+            <article class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">සිං</div>
+              <div>
+                <h3 data-i18n="features.sinhala.title">Sinhala phonetic typing</h3>
+                <p data-i18n="features.sinhala.body">
+                  Type Singlish on QWERTY keys and compose Sinhala as you go, with key hints and step-back backspace.
+                </p>
+              </div>
+            </article>
+            <article class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">⇄</div>
+              <div>
+                <h3 data-i18n="features.translate.title">Translate before you send</h3>
+                <p data-i18n="features.translate.body">
+                  Preview or edit the result, choose Natural or Direct, then insert only when you confirm.
+                </p>
+              </div>
+            </article>
+            <article class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">⎘</div>
+              <div>
+                <h3 data-i18n="features.copy.title">Translate copied messages</h3>
+                <p data-i18n="features.copy.body">
+                  When you copy a recent message and open the keyboard, see it in your language beside the original.
+                </p>
+              </div>
+            </article>
+            <article class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">▣</div>
+              <div>
+                <h3 data-i18n="features.screen.title">Screen translation</h3>
+                <p data-i18n="features.screen.body">
+                  Capture one frame after Android’s consent dialog. Text is read on the device; only recognised text is
+                  sent.
+                </p>
+              </div>
+            </article>
+            <article class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">✓</div>
+              <div>
+                <h3 data-i18n="features.offline.title">Offline suggestions &amp; spell check</h3>
+                <p data-i18n="features.offline.body">
+                  Sinhala and English word lists stay on your phone. Nothing is sent while you type.
+                </p>
+              </div>
+            </article>
+            <article class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">✦</div>
+              <div>
+                <h3 data-i18n="features.toolbar.title">Toolbar that stays out of the way</h3>
+                <p data-i18n="features.toolbar.body">
+                  SI / EN swap, Natural mode, clipboard and AI translate sit above the keys — tap only when you need
+                  them.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="how">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 data-i18n="how.title">How it works</h2>
+            <p data-i18n="how.lead">Four taps from a draft to a message you are ready to send.</p>
+          </div>
+          <div class="steps">
+            <article class="step reveal">
+              <h3 data-i18n="how.step1.title">Type</h3>
+              <p data-i18n="how.step1.body">Write in Sinhala, Singlish, English or another supported language.</p>
+            </article>
+            <article class="step reveal">
+              <h3 data-i18n="how.step2.title">Translate</h3>
+              <p data-i18n="how.step2.body">Tap the sparkle on the toolbar. Text leaves the phone only then.</p>
+            </article>
+            <article class="step reveal">
+              <h3 data-i18n="how.step3.title">Review</h3>
+              <p data-i18n="how.step3.body">Pick Natural or Direct, edit if needed, then decide.</p>
+            </article>
+            <article class="step reveal">
+              <h3 data-i18n="how.step4.title">Insert</h3>
+              <p data-i18n="how.step4.body">Insert the result yourself, then send it in the app you are using.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="screenshots">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 data-i18n="shots.title">See it in action</h2>
+            <p data-i18n="shots.lead">Keyboard toolbar, tone picker, and screen translation.</p>
+          </div>
+          <div class="shot-grid">
+            <figure class="shot reveal">
+              <img src="assets/img/screenshot-toolbar.jpg" width="1024" height="388" alt="" loading="lazy" />
+              <figcaption data-i18n="shots.toolbar">SI / EN · Natural · AI translate</figcaption>
+            </figure>
+            <figure class="shot reveal">
+              <img src="assets/img/promo-tone.jpg" width="360" height="640" alt="" loading="lazy" />
+              <figcaption data-i18n="shots.tone">Pick your tone</figcaption>
+            </figure>
+            <figure class="shot reveal">
+              <img src="assets/img/screenshot-screen-translate.png" width="360" height="640" alt="" loading="lazy" />
+              <figcaption data-i18n="shots.result">Screen translation</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="plans">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 data-i18n="plans.title">Free and Plus</h2>
+            <p data-i18n="plans.lead">
+              Typing stays free. Cloud translation uses quotas. Prices are shown in the app when you subscribe.
+            </p>
+          </div>
+          <div class="plan-grid">
+            <article class="plan reveal">
+              <h3 data-i18n="plans.free.title">Free</h3>
+              <p data-i18n="plans.free.lead">Everyday keyboard with a daily translation allowance.</p>
+              <ul>
+                <li data-i18n="plans.free.item1">Full keyboard, Sinhala &amp; Singlish modes</li>
+                <li data-i18n="plans.free.item2">Offline suggestions and spell check</li>
+                <li data-i18n="plans.free.item3">50 chat translations per day</li>
+                <li data-i18n="plans.free.item4">Screen translation requires Plus</li>
+              </ul>
+            </article>
+            <article class="plan is-plus reveal">
+              <h3 data-i18n="plans.plus.title">Plus</h3>
+              <p data-i18n="plans.plus.lead">Higher monthly quotas for chat and screen translation.</p>
+              <ul>
+                <li data-i18n="plans.plus.item1">Everything in Free</li>
+                <li data-i18n="plans.plus.item2">1,000 chat translations per month</li>
+                <li data-i18n="plans.plus.item3">30 screen translations per month</li>
+                <li data-i18n="plans.plus.item4">Subscribe or restore in the app</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="install">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 data-i18n="install.title">Install guide</h2>
+            <p data-i18n="install.lead">APK installs take a minute. Enable the keyboard after the app opens.</p>
+          </div>
+          <ol class="install-list reveal">
+            <li data-i18n="install.step1">Download the latest APK from this page.</li>
+            <li data-i18n="install.step2">
+              If Android asks, allow installs from this browser or file manager (unknown apps).
+            </li>
+            <li data-i18n="install.step3">Open the APK and install AIbokey.</li>
+            <li data-i18n="install.step4">
+              Open AIbokey and follow activation, or enable it under Settings → System → Keyboard → On-screen keyboard.
+            </li>
+            <li data-i18n="install.step5">
+              Switch to AIbokey with the keyboard switcher, then sign in with Google to use translation.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="privacy">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 data-i18n="privacy.title">Privacy in short</h2>
+            <p data-i18n="privacy.lead">Your keystrokes stay on the phone until you ask for a translation.</p>
+          </div>
+          <div class="privacy-box reveal">
+            <p data-i18n="privacy.summary">
+              Nothing is sent while you type. Text is sent only when you tap Translate, Detect or Retry, or after you
+              approve a screen capture. Screenshots never leave the device.
+            </p>
+            <ul class="privacy-points">
+              <li data-i18n="privacy.point1">Password and PIN fields disable translation.</li>
+              <li data-i18n="privacy.point2">Translation history is not stored in this version.</li>
+              <li data-i18n="privacy.point3">You can delete your account in Settings.</li>
+            </ul>
+            <p style="margin-top: 1.1rem">
+              <a href="privacy.html" data-i18n="privacy.link">Read the full privacy policy</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 data-i18n="faq.title">FAQ</h2>
+            <p data-i18n="faq.lead">Common questions before you install.</p>
+          </div>
+          <div class="faq-list faq">
+            <details class="reveal">
+              <summary data-i18n="faq.q1">Why does Android warn about keyboards?</summary>
+              <p data-i18n="faq.a1">
+                Android shows a standard warning for every third-party keyboard. AIbokey only sends text when you tap
+                Translate. See the privacy policy for details.
+              </p>
+            </details>
+            <details class="reveal">
+              <summary data-i18n="faq.q2">Can screen translation read Sinhala?</summary>
+              <p data-i18n="faq.a2">
+                Not yet. On-device OCR covers Latin, Chinese, Japanese, Korean and Devanagari. Sinhala, Tamil, Arabic,
+                Thai and Cyrillic scripts are not supported for screen capture.
+              </p>
+            </details>
+            <details class="reveal">
+              <summary data-i18n="faq.q3">What is Natural vs Direct?</summary>
+              <p data-i18n="faq.a3">
+                Natural keeps chatty phrasing. Direct is more literal. You can switch before you Insert.
+              </p>
+            </details>
+            <details class="reveal">
+              <summary data-i18n="faq.q4">What if Insert is refused?</summary>
+              <p data-i18n="faq.a4">
+                If the message changed after you translated it, Insert is refused so the wrong text is not replaced.
+                Translate again from the current text.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2 data-i18n="cta.title">Get the keyboard that gets you</h2>
+            <p data-i18n="cta.lead">Download the latest release and enable AIbokey in a few steps.</p>
+          </div>
+          <a
+            class="btn btn-primary is-disabled"
+            href="#download"
+            data-download-mirror
+            aria-disabled="true"
+            data-i18n="hero.download"
+            >Download APK</a
+          >
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-links">
+          <a href="#context" data-i18n="nav.context">Context</a>
+          <a href="#download" data-i18n="nav.download">Download</a>
+          <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+          <a href="https://github.com/AiboKeyBoard/AiboKeyboard" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <p data-i18n="footer.copy">© AIbokey. The keyboard that gets what you mean.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
